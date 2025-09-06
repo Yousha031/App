@@ -18,3 +18,19 @@
 .text-right {
   text-align: right;
 }
+
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+}
+
+.calendar-day {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.calendar-day.empty {
+  visibility: hidden;
+}

@@ -9,12 +9,12 @@ function Sidebar() {
       </div>
       <ul className="nav flex-column">
         <li className="nav-item">
-          <a className="nav-link active" href="#">
+          <a className="nav-link" href="#">
             <i className="bi bi-house-door"></i> Home
           </a>
         </li>
         <li className="nav-item">
-          <a className="nav-link" href="#">
+          <a className="nav-link active" href="#">
             <i className="bi bi-journal-medical"></i> Services
           </a>
         </li>
