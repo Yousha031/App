@@ -1,5 +1,6 @@
 import React from 'react';
 import './Sidebar.css';
+import { Link } from 'react-router-dom';
 
 function Sidebar() {
   return (
@@ -9,19 +10,19 @@ function Sidebar() {
       </div>
       <ul className="nav flex-column">
         <li className="nav-item">
-          <a className="nav-link" href="#">
+          <Link className="nav-link" to="/">
             <i className="bi bi-house-door"></i> Home
-          </a>
+          </Link>
         </li>
         <li className="nav-item">
-          <a className="nav-link active" href="#">
+          <Link className="nav-link" to="/">
             <i className="bi bi-journal-medical"></i> Services
-          </a>
+          </Link>
         </li>
         <li className="nav-item">
-          <a className="nav-link" href="#">
+          <Link className="nav-link" to="/doctors">
             <i className="bi bi-person-badge"></i> Doctors
-          </a>
+          </Link>
         </li>
         <li className="nav-item">
           <a className="nav-link" href="#">

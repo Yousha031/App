@@ -1,39 +1,38 @@
-
 [
   {
     "id": 1,
-    "name": "Dr. John Doe",
-    "email": "john.doe@example.com",
+    "name": "Dr. Arjun Sharma",
+    "email": "arjun.sharma@example.com",
     "image": "https://via.placeholder.com/150"
   },
   {
     "id": 2,
-    "name": "Dr. Jane Smith",
-    "email": "jane.smith@example.com",
+    "name": "Dr. Priya Patel",
+    "email": "priya.patel@example.com",
     "image": "https://via.placeholder.com/150"
   },
   {
     "id": 3,
-    "name": "Dr. Peter Jones",
-    "email": "peter.jones@example.com",
+    "name": "Dr. Rohan Das",
+    "email": "rohan.das@example.com",
     "image": "https://via.placeholder.com/150"
   },
   {
     "id": 4,
-    "name": "Dr. Sarah Miller",
-    "email": "sarah.miller@example.com",
+    "name": "Dr. Ananya Gupta",
+    "email": "ananya.gupta@example.com",
     "image": "https://via.placeholder.com/150"
   },
   {
     "id": 5,
-    "name": "Dr. Michael Brown",
-    "email": "michael.brown@example.com",
+    "name": "Dr. Vikram Singh",
+    "email": "vikram.singh@example.com",
     "image": "https://via.placeholder.com/150"
   },
   {
     "id": 6,
-    "name": "Dr. Emily Davis",
-    "email": "emily.davis@example.com",
+    "name": "Dr. Ishita Reddy",
+    "email": "ishita.reddy@example.com",
     "image": "https://via.placeholder.com/150"
   }
 ]
